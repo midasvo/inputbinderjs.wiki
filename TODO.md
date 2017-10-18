@@ -1,0 +1,2 @@
+- Add ability to target classes
+- Add ability to target all of either element of class within either element or class
